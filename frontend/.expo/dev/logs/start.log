@@ -10,3 +10,9 @@
 {"_e":"root:init","_t":1779820830725,"format":"v0-jsonl","version":"56.1.12"}
 {"_e":"env:mode","_t":1779820830727,"nodeEnv":"development","babelEnv":"development","mode":"development"}
 {"_e":"env:load","_t":1779820830749,"mode":"development","files":[],"env":{}}
+{"_e":"root:init","_t":1779821468694,"format":"v0-jsonl","version":"56.1.12"}
+{"_e":"env:mode","_t":1779821468695,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1779821468700,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1779821469451,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1779821470721,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1779821471579,"atlas":false,"workers":6,"host":"::","port":8081}
