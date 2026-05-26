@@ -1,0 +1,22 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "jsx": "react-native",
+    "strict": true,
+    "moduleResolution": "bundler",
+    "skipLibCheck": true,
+    "noEmit": true,
+    "baseUrl": ".",
+    "types": ["node"],
+    "paths": {
+      "@/*": ["./src/*"],
+      "@/src/*": ["./src/*"]
+    },
+
+    "ignoreDeprecations": "6.0"
+  },
+  "include": ["app/**/*.tsx", "src/**/*.ts", "src/**/*.tsx"]
+}
+
